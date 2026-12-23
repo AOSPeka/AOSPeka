@@ -92,10 +92,10 @@ Droidora aims to bring two independent operating systems together under one iden
 
 ****
 
-## License
+## Android Robot Attribution
 
-License: To be determined.
+The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the Creative Commons 3.0 Attribution License.
 
----
+Android is a trademark of Google LLC.
 
-*Droidora — Linux meets Android.*
+The Droidora project is independent and is not affiliated with or endorsed by Google.
