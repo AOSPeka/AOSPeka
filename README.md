@@ -1,66 +1,99 @@
+# Droidora
 
+**Linux meets Android.**
 
-![AOSPeka Logo](AOSPeka.png)
+Droidora is an experimental operating system project built around two independent systems: Debian GNU/Linux and LineageOS.
 
-# AOSPeka
+Our goal is to create a unified ecosystem that combines the flexibility of Linux with the versatility of Android, while keeping both systems independent.
 
-### Pure Android. Built for Every Device.
+## Project Structure
 
-Welcome to **AOSPeka**, an open-source Android ROM project dedicated to bringing pure AOSP experiences to individual devices.
+Droidora consists of two main operating systems:
 
-Our goal is to build device-specific ROMs based on the official Android Open Source Project (AOSP), without relying on Generic System Images (GSIs).
+### Droidora Linux
+- Based on Debian.
+- GNU/Linux environment.
+- Independent system kernel and userspace.
+- Designed for computers and future ARM devices.
 
-## 🎯 Our Goals
+### Droidora Android
+- Based on LineageOS.
+- Android application compatibility.
+- Independent Android environment.
+- Designed for smartphones and tablets.
 
-- Pure AOSP experience.
-- Dedicated builds for each supported device.
-- Device-specific kernel integration.
-- Hardware compatibility and optimization.
-- Open-source development.
-- Minimal modifications to the original Android experience.
+## Architecture
 
-## 📱 Supported Devices
+Droidora follows a dual-system architecture.
 
-### Samsung Galaxy J2 Pro (2018)
+```text
+                 DROIDORA
+                     |
+          +----------+----------+
+          |                     |
+    DROIDORA LINUX        DROIDORA ANDROID
+          |                     |
+        Debian               LineageOS
+          |                     |
+     GNU/Linux              Android
+          |                     |
+     Linux Kernel          Android Kernel
+```
 
-| Specification | Details |
-|---|---|
-| Model | SM-J250M |
-| Codename | `j2y18lte` |
-| Architecture | ARM64 |
-| ROM | AOSPeka 11 |
-| Android Version | Android 11 |
+Both systems maintain their own:
+- Kernel and boot process.
+- System services.
+- Filesystem and system partitions.
+- Package management.
+- Update mechanisms.
 
-## 🧩 Technology
+## Development Devices
 
-- Android Open Source Project (AOSP)
-- Android Framework
-- Android Runtime (ART)
-- Linux Kernel
-- Device Trees
-- Hardware Abstraction Layers (HALs)
+Initial development targets:
 
-## 📦 Releases
+| Device | Architecture | Purpose |
+|---|---|---|
+| Samsung NP550XDA-KF2BR | x86_64 | Main Linux development platform |
+| Samsung Galaxy J2 Pro 2018 (SM-J250M) | ARM64 platform | Android development platform |
 
-Official builds and development updates will be published here as the project progresses.
+## Repository Structure
 
-## 🛠️ Development Status
+```text
+Droidora/
+├── linux/
+│   ├── debian/
+│   ├── kernel/
+│   ├── desktop/
+│   └── installer/
+├── android/
+│   ├── lineageos/
+│   ├── device/
+│   ├── kernel/
+│   └── vendor/
+├── bootmanager/
+├── branding/
+├── documentation/
+└── website/
+```
 
-**AOSPeka 11 is under development.**
+## Project Status
 
-Our first target is the Samsung Galaxy J2 Pro (SM-J250M).
+**Status: Experimental / Early Development**
 
-## 📜 License and Attribution
+Droidora is currently in its initial planning and development stages.
 
-AOSPeka is an independent open-source project based on AOSP.
+Features, architecture and supported devices may change as development progresses.
 
-Android is a trademark of Google LLC.
+## Philosophy
 
-The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the Creative Commons 3.0 Attribution License.
+Droidora aims to bring two independent operating systems together under one identity, without sacrificing the characteristics of either platform.
 
-## 🌟 Join the Project
+**Two systems. One ecosystem.**
 
-Contributions, suggestions and collaboration are welcome!
+## License
 
-**AOSPeka — Pure Android, Device by Device.**
+License: To be determined.
 
+---
+
+*Droidora — Linux meets Android.*
