@@ -90,6 +90,8 @@ Droidora aims to bring two independent operating systems together under one iden
 
 **Two systems. One ecosystem.**
 
+****
+
 ## License
 
 License: To be determined.
